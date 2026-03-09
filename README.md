@@ -8,6 +8,9 @@
   <a href="mailto:mustafahu214@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
+  <a href="https://mustafahussien.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="https://github.com/Mustafahu21">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
@@ -55,6 +58,20 @@
 | [**Taskati**](https://github.com/Mustafahu21/taskati) | ✅ A task management app for organizing daily tasks with a clean, minimal UI | Flutter · Dart |
 | [**BMI Calculator**](https://github.com/Mustafahu21/BMI_Calc) | ⚖️ A BMI calculator app with health category classification and a clean UI | Flutter · Dart |
 
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mustafahu21&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mustafahu21&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mustafahu21&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
 
 <p align="center">
   <i>"The best way to predict the future is to build it."</i>
